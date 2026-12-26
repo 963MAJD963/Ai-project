@@ -1,0 +1,8 @@
+.venv/
+.tools/
+.reader/
+tmp/
+__pycache__/
+*.pyc
+runs/
+*.zip
